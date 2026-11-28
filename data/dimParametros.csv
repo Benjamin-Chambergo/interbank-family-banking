@@ -1,0 +1,7 @@
+﻿Parametro;Valor;Tipo;Descripcion
+SCORE_MIN_PILOTO;3.00;SUPUESTO;Puntaje de potencial minimo para entrar al piloto
+UMBRAL_INGRESO_ALTO;15000.00;SUPUESTO;"Ingreso del hogar desde el cual es Premium (Interbank no informo montos; referencia del enunciado)"
+UMBRAL_INGRESO_PRE;6000.00;SUPUESTO;Ingreso del hogar desde el cual un hogar fuera de Renta Alta es Pre-Renta Alta (piso del Segmento 4: 6001)
+UMBRAL_PASIVO_ALTO;100000.00;SUPUESTO;"Pasivos del hogar desde los cuales es Premium (Interbank no informo montos; referencia del enunciado)"
+UMBRAL_PRODUCTOS;2.00;SUPUESTO;Productos promedio por adulto para considerar vinculacion Alta
+UMBRAL_SOW;0.50;SUPUESTO;SOW menor a este valor: la deuda del cliente esta repartida en otras entidades
